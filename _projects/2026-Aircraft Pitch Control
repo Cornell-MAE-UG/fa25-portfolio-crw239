@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Crane
+title: Aircraft Pitch Control
 description: Simple crane design with actuator
 technologies: [MATLAB]
 image: 
