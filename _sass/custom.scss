@@ -147,16 +147,19 @@ footer {
   max-width: 100%;
 }
 
-.gallery-item {
+.project-gallery .gallery-item {
+  max-width: 250px;
+  max-height: none;
+  overflow: visible;
   text-align: center;
   transition: transform 0.3s ease;
-  max-width: 250px;
 }
 
-.gallery-item img {
-  width: 100%;
-  aspect-ratio: 1 / 1;
+.project-gallery .gallery-item img {
   display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
   object-position: center;
   border-radius: 8px;
