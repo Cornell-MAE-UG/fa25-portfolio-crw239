@@ -3,7 +3,20 @@ layout: project
 title: Aircraft Pitch Attitude Control
 description: Simple crane design with actuator
 technologies: [MATLAB]
-image: 
+image: /assets/images/aircraft-pitch-control.png
 ---
 
-Aircraft Pitch Attitude Control
+We present a developed a nonlinear model of the aircraft’s pitch dynamics and linearized it around steady, level flight.
+
+
+{% assign report_url = '/assets/MAE%203260%20Final%20Group%20Work.pdf' | relative_url %}
+
+<p><a href="{{ report_url }}">Open the project report (PDF)</a></p>
+
+<iframe
+  src="{{ report_url }}"
+  title="Aircraft Pitch Attitude Control project report"
+  width="100%"
+  height="800"
+  style="border: 0;">
+</iframe>
