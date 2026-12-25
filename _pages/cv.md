@@ -16,7 +16,7 @@ crw239@cornell.edu · +1 (310) 367-8365 · LinkedIn
 ---
 
 #### Objective
-Aspiring engineering student with a strong foundation in.... Passionate about ... and eager to apply my knowledge in real-world applications.
+Mechanical engineering student at Cornell University pursuing a minor in aerospace engineering and seeking a Summer 2027 internship. Interested in applying my experience in mechanical design, computational modeling, and experimental testing to the development and optimization of engineering systems, with a particular focus on aerodynamics, flight dynamics, and advanced manufacturing.
 
 ---
 
