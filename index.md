@@ -6,7 +6,7 @@ title: Chris Weng
 ## About Me
 
 
-![Profile Picture]({{ "assets/images/composite.png" | relative_url }}){: class="profile-image"}
+![Profile Picture]({{ "assets/images/Composite.png" | relative_url }}){: class="profile-image"}
 
  
 I'm Chris Weng, a junior at Cornell University majoring in mechanical engineering and minoring in aerospace engineering.
